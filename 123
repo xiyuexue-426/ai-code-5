@@ -1,0 +1,13 @@
+cd /home/xue/homework4/drone_ws
+./run_sim.sh --x 8 --y 7
+
+
+source /opt/ros/humble/setup.bash
+source /home/xue/homework4/drone_ws/install/setup.bash
+ros2 run rqt_image_view rqt_image_view /target/debug_image
+
+
+
+source /opt/ros/humble/setup.bash
+source /home/xue/homework4/drone_ws/install/setup.bash
+ros2 run course_uav offboard_demo
